@@ -184,7 +184,6 @@ technical details.
 |---|---|
 | help art: `helpmenu` and `help001a`..`help025b` (51 images) | not translated yet |
 | optional punctuation keyboard (`pennyu24`) | not repainted |
-| emulator and hardware testing | build and ROM checks pass, but the ROM has not been playtested in an emulator or on a DS yet, so some clipped text or art may remain |
 
 ## what remains and will remain unchanged 🎀
 
