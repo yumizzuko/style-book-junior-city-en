@@ -1,4 +1,4 @@
-# 🎀 Style Book - Junior City / スタイルブック ～ジュニアシティ～ — English fan translation 🎀
+# 🎀 Style Book - Junior City / スタイルブック～ジュニアシティ～ — English fan translation 🎀
 
 an English translation of **Style Book - Junior City** (スタイルブック
 ～ジュニアシティ～), a Japan-only DS game. it is delivered as an **xdelta patch**
