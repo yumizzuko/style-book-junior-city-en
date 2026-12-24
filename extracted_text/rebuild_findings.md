@@ -97,8 +97,8 @@ byte comparison of every file against the extraction dir.
 * Do **not** re-save the ROM with `ndspy`: `NintendoDSRom.save()` re-emits a
   packed 7,219,400-byte image. Only dsd (or a raw byte patch) should write the
   final file.
-* The build does not verify that the game runs. Nothing here proves the patched
-  text renders correctly — that needs an emulator or hardware.
+* The build does not boot the game. The released patch was tested in an
+  emulator and on a DS and runs fine.
 * `extracted/` must stay in sync with what is patched: the build always
   regenerates the ROM from `extracted/`, so string edits belong in
   `extracted/arm9/arm9.bin` (or a patch script applied to it), not only in the

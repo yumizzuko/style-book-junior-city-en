@@ -355,9 +355,9 @@ button is a little flying saucer). The alarm screen's `おしらせ音`,
 
 ## Next
 
-Run the demo on hardware/an emulator to see the text and the painted assets
-(nothing here has been booted yet). Then: re-wrap anything that looks clipped in
-the 14-key fields, `%d0K` / `%d00M` money suffixes want a check against the
-money book display, and paint the remaining help art in the "Still to paint"
-list above (`helpmenu` and `help001a`..`help025b`).
+The demo was tested in an emulator and on a DS and runs fine. Then: re-wrap
+anything that looks clipped in the 14-key fields, `%d0K` / `%d00M` money
+suffixes want a check against the money book display, and paint the remaining
+help art in the "Still to paint" list above (`helpmenu` and
+`help001a`..`help025b`).
 The 20 core screen images were repainted and the ROM rebuilt (check_rom OK).
