@@ -1,0 +1,31 @@
+# ROM images, saves and emulator state are never committed
+*.nds
+*.sav
+*.dsv
+*.ml1
+*.ml2
+*.old
+
+# Generated from the retail ROM
+/extracted/
+/decompiled/
+/disasm/
+/dsd/
+
+# Retail-derived backups (recreated by the build from your own ROM)
+/extracted_text/translations/original/
+
+# Generated previews, screenshots and work images
+/images/
+/images_for_agent/
+/images_to_translate/
+/previews/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.DS_Store
+Thumbs.db

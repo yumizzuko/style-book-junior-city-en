@@ -1,0 +1,12 @@
+# Text fragments that live inside larger pointer blobs, so the blob-based
+# inventory could not see them as whole strings.  offset <TAB> english <TAB> capacity
+0x090F70	What do you\nlike most?	23
+0x091438	No friends are\nregistered yet!	35
+0x0903EC	What a cute face!	19
+0x08886C	If it's OK to lose\nthe text written so far,\ntouch Back again.	87
+0x08EF48	When you finish\nsigning, touch\nConfirm!	51
+0x08FAE4	It's your\ndiary corner!	23
+0x0911AC	Which of us do\nyou like best?\nTouch a screen!	55
+0x092DD4	Signature\nregistered!	31
+0x093280	Signature\nconfirmed!	27
+0x093460	Turn on DS\nWireless Comm.	31

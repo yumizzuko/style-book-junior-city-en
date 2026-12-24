@@ -1,0 +1,349 @@
+# ARM9 English strings. offset <TAB> English
+# Every line must fit ascii_capacity from extracted_text/string_slots.csv.
+# Format strings keep their % tokens. Left untouched on purpose:
+#   0x0940A4 友達ニックネーム  and 0x0940B8 ○ニックネーム○  are match tokens
+#   used inside the message banks; translating them breaks substitution.
+#   0x0940E0 is a blank spacer.
+0x08EB28	Holiday
+0x08EB30	Holiday
+0x08EB38	Jan 1st
+0x08EB40	Holiday
+0x08EB48	Holiday
+0x08EB50	Marine
+0x08EB58	Marine
+0x08EB60	Sports Day
+0x08EB6C	Culture Day
+0x08EB78	Vernal Eq.
+0x08EB84	Autumn Eq.
+0x08EB90	Sports Day
+0x08EB9C	Green Day
+0x08EBA8	Green Day
+0x08EBB4	Kids' Day
+0x08EBC0	Coming of Age
+0x08EBD0	Coming of Age
+0x08EBE0	Showa Day
+0x08EBF0	Respect Elders
+0x08EC00	Respect Elders
+0x08EC10	Emperor's Day
+0x08EC20	Emperor's Day
+0x08EC30	Labor Thanksgiving
+0x08EC44	Constitution Day
+0x08EC58	Foundation Day
+0x08ECA4	No name
+0x08ECB4	No name
+0x08ECC8	~%02d:%02d
+0x08ECD4	No plans yet.
+0x08ECE8	No diary yet.
+0x08ECFC	%4d/%2d/%2d (%s)
+0x08ED10	Substitute day
+0x08ED20	Public holiday
+0x08ED40	No.%2s
+0x08ED48	No.%2s
+0x08EDF0	%4d/%2d/%2d (%s)
+0x08F0B0	Wrong signature.
+0x08F4E0	Carry-over
+0x08F674	%d/%d
+0x08F688	%d0K
+0x08F6B0	%d/%d/%d (%s)
+0x08F7B0	Starting money
+0x08F7D8	%d00M
+0x08F7E0	%d0K
+0x08FC50	Let's write page 1!
+0x08FC68	Let's write page 2!
+0x08FE6C	%4d pcs
+0x0902FC	          Nothing here
+0x090334	%4d pcs
+0x09034C	Which diary?
+0x090794	Nakamura
+0x0907A5	--------
+0x0907B6	Nakamura
+0x0907D4	Sheepy
+0x0907EC	--------
+0x090804	--------
+0x090818	Big eyes
+0x090829	Cool pose
+0x09083A	--------
+0x09084B	--------
+0x090890	Berry
+0x0908A1	--------
+0x0908B2	Berry
+0x0908D0	Pudding
+0x0908E8	Strawberry sweets
+0x090900	--------
+0x090914	Big blue eyes
+0x090925	--------
+0x090936	--------
+0x090947	--------
+0x09098C	Lucky
+0x09099D	--------
+0x0909AE	Lucky
+0x0909CC	Bananas
+0x0909E4	--------
+0x0909FC	--------
+0x090A10	Head star
+0x090A21	Tree climbing
+0x090A32	Mischief
+0x090A43	--------
+0x090A54	I love playing outside and bananas!
+0x090A88	James Mint
+0x090A99	--------
+0x090AAA	James Mint
+0x090AC8	Cookie
+0x090AE0	--------
+0x090AF8	--------
+0x090B0C	Red necktie
+0x090B1D	Good at sports
+0x090B2E	Flies planes
+0x090B3F	--------
+0x090B50	I've got great reflexes!
+0x090B84	Chibizo
+0x090B95	--------
+0x090BA6	Chibizo
+0x090BC4	Skateboard
+0x090BDC	Surfing
+0x090BF4	Chocolate
+0x090C08	Round eyes
+0x090C19	--------
+0x090C2A	--------
+0x090C3B	--------
+0x090C4C	I love rap and chocolate!
+0x090D50	Can
+0x090D58	Sag
+0x090D68	Cap
+0x090D70	Leo
+0x090D98	Pis
+0x090DA8	AB
+0x090DB0	Tau
+0x090DC0	Vir
+0x090DD0	Sco
+0x090DD8	Manga
+0x090DE0	Games
+0x090DE8	Movies
+0x090DF0	Gem
+0x090E00	Teacher
+0x090E0C	Ari
+0x090E18	Celebs
+0x090E24	Drinks
+0x090E30	Animals
+0x090E3C	Brands
+0x090E48	Lib
+0x090E54	Aqu
+0x090E60	Food
+0x090E6C	Sports
+0x090E78	Subject
+0x090E84	Girls
+0x090E90	Bugs
+0x090E9C	Boys
+0x090EA8	Characters
+0x090EB8	Artist
+0x090EC8	Fashion
+0x090ED8	Accessories
+0x090EE8	TV Shows
+0x090EF8	What's your skill?
+0x090F0C	What's your hobby?
+0x090F20	Athlete
+0x090F34	Your surname?
+0x090F48	What's your name?
+0x0912A0	On
+0x091800	Lucky bag
+0x09180C	Lucky bag
+0x091818	Purple pen
+0x091824	Lucky bag
+0x091830	Lucky bag
+0x09183C	Green pen
+0x091848	Logo decal
+0x091854	Lucky bag
+0x091860	Purple pen
+0x09186C	Lucky bag
+0x091878	Blue pen
+0x091884	Lucky bag
+0x091890	Lucky bag
+0x09189C	Lucky bag
+0x0918A8	Logo decal
+0x0918B4	Red pen
+0x0918C0	Red pen
+0x0918CC	Brown pen
+0x0918D8	Lucky bag
+0x0918E4	Yellow pen
+0x0918F0	Lucky bag
+0x0918FC	Black pen
+0x091908	Black pen
+0x091914	Brown pen
+0x091920	Lucky bag
+0x09192C	Lucky bag
+0x091938	Yellow pen
+0x091944	Green pen
+0x091950	Lucky bag
+0x09195C	Lucky bag
+0x091968	Blue pen
+0x091974	Lucky bag
+0x091980	MP Sticker 1
+0x091990	AB Sticker 1
+0x0919A0	AB Sticker 3
+0x0919B0	MP Sticker 1
+0x0919C0	MP Sticker 2
+0x0919D0	MP Sticker 2
+0x0919E0	MP Sticker 3
+0x0919F0	MP Sticker 3
+0x091A00	AB Sticker 2
+0x091A10	PP Sticker 1
+0x091A20	PP Sticker 2
+0x091A30	AB Sticker 1
+0x091A40	PP Sticker 2
+0x091A50	PP Sticker 3
+0x091A60	PP Sticker 3
+0x091A70	DL Sticker 1
+0x091A80	DL Sticker 1
+0x091A90	DL Sticker 2
+0x091AA0	DL Sticker 2
+0x091AB0	DL Sticker 3
+0x091AC0	DL Sticker 3
+0x091AD0	PP Sticker 1
+0x091AE0	AB Sticker 4
+0x091AF0	AB Sticker 4
+0x091B00	AB Sticker 5
+0x091B10	AB Sticker 5
+0x091B20	MP Sticker 4
+0x091B30	MP Sticker 4
+0x091B40	PP Sticker 4
+0x091B50	PP Sticker 4
+0x091B60	DL Sticker 4
+0x091B70	DL Sticker 4
+0x091B80	AB Sticker 6
+0x091B90	AB Sticker 6
+0x091BA0	MP Sticker 5
+0x091BB0	MP Sticker 5
+0x091BC0	AB Sticker 3
+0x091BD0	AB Sticker 2
+0x091BE0	Light blue pen
+0x091BF0	Light blue pen
+0x091C00	BCG Sticker 1
+0x091C10	BCG Sticker 1
+0x091C20	BCG Sticker 2
+0x091C30	BCG Sticker 2
+0x091C40	BCG Sticker 3
+0x091C50	BCG Sticker 3
+0x091C60	BCG Sticker 4
+0x091C70	BCG Sticker 4
+0x091C80	Leaf No.07
+0x091C94	Leaf No.08
+0x091CA8	Leaf No.09
+0x091CBC	Leaf No.10
+0x091CD0	Leaf No.11
+0x091CE4	Leaf No.12
+0x091CF8	AB T-Shirt 1
+0x091D0C	AB T-Shirt 1
+0x091D20	MP T-Shirt 1
+0x091D34	MP T-Shirt 1
+0x091D48	PP T-Shirt 1
+0x091D70	PP T-Shirt 1
+0x091D84	DL T-Shirt 1
+0x091D98	DL T-Shirt 1
+0x091DAC	AB T-Shirt 2
+0x091DC0	AB T-Shirt 2
+0x091DD4	PP T-Shirt 2
+0x091DE8	PP T-Shirt 2
+0x091DFC	Leaf No.01
+0x091E10	Leaf No.02
+0x091E24	Leaf No.03
+0x091E38	Leaf No.04
+0x091E4C	Leaf No.05
+0x091E60	Leaf No.06
+0x091F64	MP Jacket 1
+0x091F78	PP Jacket 1
+0x091F8C	PP Jacket 1
+0x091FA0	DL Jacket 1
+0x091FB4	DL Jacket 1
+0x091FC8	BCG Jacket 1
+0x091FDC	BCG Jacket 1
+0x091FF0	AB Jacket 2
+0x092004	AB Jacket 2
+0x092018	MP Jacket 2
+0x09202C	MP Jacket 2
+0x092040	BCG T-Shirt 1
+0x092054	BCG T-Shirt 1
+0x092068	AB Jacket 3
+0x09207C	AB Jacket 3
+0x092090	SB Jacket 2
+0x0920A4	BCG T-Shirt 2
+0x0920B8	BCG T-Shirt 2
+0x0920CC	SB Jacket 2
+0x0920E0	AB Jacket 1
+0x0920F4	AB Jacket 1
+0x092108	MP Jacket 1
+0x092208	a Chibizo sticker sheet.
+0x092224	Koron's sticker.
+0x092240	Coco Macaron sticker.
+0x09225C	A pink-based leaf.
+0x092278	A pastel leaf page.
+0x092294	A James Mint sticker.
+0x092678	Berry and Koron stickers.
+0x0926F4	A James Mint T-shirt.
+0x09274C	James Mint and I Love Q\nstickers.
+0x092880	A James Mint jacket.
+0x092C94	 was added!
+0x092D5C	Correct!
+0x092D68	Wrong!
+0x092D8C	One try left!
+0x092D9C	Two tries left!
+0x093234	Wrong!
+0x093240	Correct!
+0x093258	Wrong signature.
+0x093830	 please
+0x09383C	 is here
+0x093860	 please.
+0x093870	 is now full.
+0x093880	 as money, please.
+0x093894	Money book: 
+0x0938A8	Schedule save 
+0x0938C0	space is running low, 
+0x0938D8	Save space is low, 
+0x0938F0	it is running out.
+0x093908	old amounts carry over
+0x093920	check Memory Check for
+0x093938	how many days are left.
+0x093950	old data is cleared
+0x093968	Diary save space is 
+0x093980	check Memory Check for
+0x093998	how many days are left.
+0x0939B0	check Memory Check for
+0x0939C8	how many days are left.
+0x0939E0	old diaries are cleared
+0x093A60	Today is %2d/%2d (%s)
+0x093A7C	%s!
+0x0940F4	Celeb Level
+0x094104	Pop Level
+0x094114	Magic Level
+0x094124	Miracle Level
+0x094134	Pretty Level
+0x094144	Cute Level
+0x094154	Sweet Level
+0x094164	Petit Celeb Level
+0x094178	Gorgeous Level
+0x09418C	Premium Level
+0x0941A0	Petit Cute Level
+0x094280	DS Card not found.
+0x0942A0	Stopping this software.
+0x0942D4	turn the power ON.
+0x0942EC	Card, put it back in, then
+0x094308	Turn power OFF, remove the DS
+0x094328	Cannot read the backup data.
+0x094368	That's correct!
+0x094378	That's not right.
+0x094800	Waiting for diaries
+0x094818	          Nothing here
+0x094834	No diaries are shared yet.
+0x094864	Which diary do you want?
+0x09488C	Waiting for diaries
+0x0948A4	Communicating...
+0x094914	%4d pcs
+0x094A58	          Nothing here
+0x094B08	Initialising...
+0x094B18	 cannot be done.
+0x094B2C	Initialising now.
+0x094B40	Initialisation done.
+0x094B70	If you continue, the game 
+0x094B90	cannot start. Please restart.
+0x094BB0	Save data is corrupted.
+0x094BD0	Press A to initialise the save
+0x094BF0	Do not turn the power OFF.
